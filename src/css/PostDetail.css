@@ -1,0 +1,255 @@
+/* PostDetail.css */
+
+.post-detail-container {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 30px 20px;
+  font-family: "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+  background-color: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.post-box {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 16px;
+  border: 1px solid #ddd;
+  margin-bottom: 20px;
+}
+
+/* 📌 메타 정보 (작성자/날짜/조회수) */
+.post-meta {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+/* ✍ 글 제목 */
+.post-title {
+  font-size: 26px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+/* 📝 본문 */
+.post-content {
+  font-size: 16px;
+  line-height: 1.75;
+  color: #444;
+  white-space: pre-wrap;
+  margin-bottom: 30px;
+}
+
+/* ❤️ 좋아요 버튼 */
+.like-section {
+  margin-bottom: 20px;
+}
+
+.like-btn {
+  border: none;
+  background-color: transparent;
+  font-size: 1.1rem;
+  cursor: pointer;
+  color: crimson;
+}
+
+/* 🎛 버튼 그룹 */
+.button-group {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.button-group button {
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  border: none;
+  transition: 0.3s;
+}
+
+/* ✏ 수정 버튼 */
+.edit-btn {
+  background-color: #facc15;
+  color: #333;
+  padding: 12px 20px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  box-shadow: 0 4px 10px rgba(250, 204, 21, 0.4);
+  transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.edit-btn:hover {
+  background-color: #eab308;
+  transform: translateY(-2px);
+}
+
+.edit-btn:active {
+  background-color: #ca8a04;
+  transform: scale(0.96);
+}
+
+/* 🗑 삭제 버튼 */
+.delete-btn {
+  background-color: #ef4444;
+  color: #fff;
+  padding: 12px 20px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  box-shadow: 0 4px 10px rgba(239, 68, 68, 0.4);
+  transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.delete-btn:hover {
+  background-color: #dc2626;
+  transform: translateY(-2px);
+}
+
+.delete-btn:active {
+  background-color: #b91c1c;
+  transform: scale(0.96);
+}
+
+/* 🔙 목록 버튼 */
+.back-btn {
+  background-color: #60a5fa;
+  color: #fff;
+  padding: 12px 20px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  box-shadow: 0 4px 10px rgba(96, 165, 250, 0.4);
+  transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.back-btn:hover {
+  background-color: #3b82f6;
+  transform: translateY(-2px);
+}
+
+.back-btn:active {
+  background-color: #2563eb;
+  transform: scale(0.96);
+}
+
+/* ─────────────── 댓글 섹션 ─────────────── */
+
+.divider {
+  margin: 30px 0;
+  border: none;
+  border-top: 1px solid #ddd;
+}
+
+.comment-section {
+  margin-top: 40px;
+}
+
+.comment-list {
+  margin-top: 20px;
+}
+
+.comment-item {
+  margin-bottom: 24px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #ddd;
+  display: flex;
+  flex-direction: column;
+}
+
+.comment-top {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.comment-date {
+  font-size: 0.8em;
+  color: #888;
+}
+
+.comment-text {
+  font-size: 14px;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.comment-actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.comment-delete-btn {
+  background-color: #f87171;
+  color: #fff;
+  padding: 6px 12px;
+  font-size: 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(248, 113, 113, 0.3);
+  transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.comment-delete-btn:hover {
+  background-color: #ef4444;
+  transform: translateY(-1px);
+}
+
+.comment-delete-btn:active {
+  background-color: #dc2626;
+  transform: scale(0.95);
+}
+
+/* 댓글 입력창 */
+.comment-input-wrapper {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.comment-input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  resize: none;
+  font-size: 14px;
+  background-color: #fff;
+  transition: border-color 0.3s;
+}
+
+.comment-input::placeholder {
+  color: #aaa;
+}
+
+.submit-comment-btn {
+  align-self: flex-end;
+  background-color: #60a5fa;
+  color: white;
+  padding: 10px 16px;
+  font-size: 14px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(96, 165, 250, 0.3);
+  transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.submit-comment-btn:hover {
+  background-color: #3b82f6;
+  transform: translateY(-1px);
+}
+
+.submit-comment-btn:active {
+  background-color: #2563eb;
+  transform: scale(0.96);
+}

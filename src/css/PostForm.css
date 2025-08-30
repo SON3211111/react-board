@@ -1,0 +1,60 @@
+/* PostForm.css */
+
+.postform-container {
+  max-width: 600px;
+  margin: 50px auto;
+  background: #f9f9f9;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+  font-family: 'Noto Sans KR', sans-serif;
+}
+
+.postform-title {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.postform-label {
+  display: block;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.postform-input,
+.postform-textarea {
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  margin-bottom: 20px;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+.postform-textarea {
+  resize: vertical;
+}
+
+.postform-button {
+  width: 100%;
+  padding: 14px;
+  border-radius: 12px;
+  background-color: #fae100; 
+  border: none;
+  font-size: 16px;
+  font-weight: bold;
+  color: #333;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.postform-button:hover {
+  background-color: #fcd800;
+}
+
+.postform-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

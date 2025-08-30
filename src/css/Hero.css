@@ -1,0 +1,35 @@
+/* src/css/Hero.css */
+.hero {
+  background-image: url("https://source.unsplash.com/1600x900/?mountain");
+  background-size: cover;
+  background-position: center;
+  height: 400px;
+  position: relative;
+  color: white;
+  text-align: center;
+}
+
+.hero-overlay {
+  background-color: rgba(0, 0, 0, 0.5);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-title {
+  font-size: 48px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.hero-subtitle {
+  font-size: 20px;
+  margin-top: 10px;
+}
+
+.logo:hover {
+  opacity: 0.8;
+  transition: opacity 0.2s ease-in-out;
+}

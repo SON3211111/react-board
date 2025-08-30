@@ -1,0 +1,20 @@
+/* src/css/Navbar.css */
+.menu-bar {
+  background-color: #fdd835; /* 노란색 */
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  padding: 12px 0;
+  font-weight: bold;
+  border-top: 1px solid #ccc;
+  border-bottom: 1px solid #ccc;
+}
+
+.menu-bar a {
+  color: black;
+  text-decoration: none;
+}
+
+.menu-bar a:hover {
+  color: chocolate;
+}
